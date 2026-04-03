@@ -1,21 +1,6 @@
-﻿
-using Graphs;
-
-var graph = new Graph();
-graph.AddNode(label: "A");
-graph.AddNode(label: "B");
-graph.AddNode(label: "C");
-graph.AddEdge("A", "B");
-graph.AddEdge("C", "B");
-graph.AddEdge("A", "C");
-graph.Print();
-
-graph.RemoveEdge("A", "B");
-graph.Print();
-
-graph.RemoveEdge("C", "D");
-
-graph.RemoveNode(label: "A");
-graph.Print();
-
-graph.TranverseDepthFirst(root: "A");
+﻿var graph =  new Graph(10, true);
+graph.AddEdge(0, 1);
+graph.AddEdge(0, 2); // bi directional edge
+graph.AddEdge(1, 2); // unidirectional edge 
+graph.AddEdge(2, 0); // bi directional edge
+graph.AddEdge(2, 3);
